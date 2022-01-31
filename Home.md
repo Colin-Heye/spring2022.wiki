@@ -9,9 +9,9 @@ Signing in using these credentials will bring you to textbooks page.
 Finally from here the textbook can be read by clicking the red start button. 
 
 <h5>Lab#1<h5>
-* In this lab I used a virtual windows 10 machine to remotely access my workstation in the Champlain domain. 
-* The ping command is the only command I used and it is was used to find the ip address of my workstation.
-* I didn't find any new definitions to learn.
+* In this lab I used a virtual windows 10 machine to remotely access my workstation in the Champlain domain. <h5>
+* The ping command is the only command I used and it is was used to find the ip address of my workstation.<h5>
+* I didn't find any new definitions to learn.<h5>
 * The only problem I ran into was when trying to remote connect to the desktop I was using a forward slash(/) and not a backslash(\), and was unable to get pass the credentials. To troubleshoot I closed the connection software and reopened it, and re entered my information. This way I went through it from the start to hopefully fix any mistakes I had missed, which I had. 
 
 
