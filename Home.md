@@ -14,7 +14,7 @@ Finally from here the textbook can be read by clicking the red start button.
 * I didn't find any new definitions to learn.<h5>
 * The only problem I ran into was when trying to remote connect to the desktop I was using a forward slash(/) and not a backslash(\), and was unable to get pass the credentials. To troubleshoot I closed the connection software and reopened it, and re entered my information. This way I went through it from the start to hopefully fix any mistakes I had missed, which I had. 
 
-
-
+<h5>Lab#1<h5>
+*In this lab I created a virtual machine on my skiff desktop my remotely connecting to it with VMware Horizon.<h5>
 
 
