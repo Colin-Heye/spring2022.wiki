@@ -32,5 +32,7 @@ As shown the right most bit is of least significance whilst the opposite is true
 	To do the same with a two’s complement number we use Sign Extension, To do this repeat the sign bit of the short bit version to the left, until reaching the desired higher bit. For example, to bring a 16 bit number into a 32 one, you would simply repeat the sign bit of the 16 bit number 4 times to the left. 
 Binary Numbers and Base Systems as Fast as Possible
 Computers use a binary system of two symbols to represent electricity being on or off. For our number system we use a decimal system. This is a base 10 system. There can be any variety of systems and some are less efficient than others. We use positional notation to keep these systems from having a crazy amount of symbols. Positional notation is the act of using your base for multiplication as move from the right to left most digits, and the act of adding 0 and 1 right and left when counting. Since we have already used base 10 for so long we continue to use it, even if systems like base 6 might be more efficient for a variety of reasons. Urls use these base systems to create a lot of unique identifiers for sites. The random characters in a url represent a one large number used to uniquely identify that exact page and url. 
+
+
  
  
