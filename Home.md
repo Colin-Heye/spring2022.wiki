@@ -20,4 +20,10 @@ Finally from here the textbook can be read by clicking the red start button.
 *I did not learn any new definitions
 *I was originally trying to create the VM just on the VMware machine and not my skiff desktop. I haqd to go back to the first lab and follow the steps to get it to work. 
 
+<h5>Lab-Data Types and Representation<<h5>
+*In this lab I used hex editor to study the different between three different formats of text documents(pdf,jpg,docx) and a jpg image file. I also got familiar with the hex editor binary system with signed and unsigned integers.  
+*I did not use any new commands in this lab
+*I did not learn any definitions but I did hear some buzz words I have learned a but about before such as unsigned or signed integers.
+*I did not really face any issues with lab, nor ran into any troubleshooting issues. 
+
 
